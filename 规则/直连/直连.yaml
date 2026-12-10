@@ -28,3 +28,5 @@ payload:
 - DOMAIN-SUFFIX,steamstatic.com
 - DOMAIN-SUFFIX,steamcontent.com
 - DOMAIN-SUFFIX,akamaihd.net
+# SexBJCam / TopKBJ 播放流（主站走节点，流走直连）
+- DOMAIN-SUFFIX,so279tk.cc

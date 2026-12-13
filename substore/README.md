@@ -20,11 +20,11 @@
 
    | 顺序 | customName | 远程链接 | 脚本参数 |
    |---|---|---|---|
-   | 1 | `control` | `https://cdn.jsdelivr.net/gh/506500125/clash-@main/substore/op0-control.js` | 不填 |
-   | 2 | `base` | `https://cdn.jsdelivr.net/gh/506500125/clash-@main/substore/op1-base.js` | `{"name": "机场组合", "type": "collection"}` |
-   | 3 | `adblock-big` | `https://cdn.jsdelivr.net/gh/506500125/clash-@main/substore/op2-adblock-big.js` | 不填 |
-   | 4 | `adblock-small` | `https://cdn.jsdelivr.net/gh/506500125/clash-@main/substore/op3-adblock-small.js` | 不填 |
-   | 5 | `phone-slim` | `https://cdn.jsdelivr.net/gh/506500125/clash-@main/substore/op4-phone-slim.js` | 不填 |
+   | 1 | `control（设备识别）` | `https://cdn.jsdelivr.net/gh/506500125/clash-@main/substore/op0-control.js` | 不填 |
+   | 2 | `base（基础配置）` | `https://cdn.jsdelivr.net/gh/506500125/clash-@main/substore/op1-base.js` | `{"name": "机场组合", "type": "collection"}` |
+   | 3 | `adblock-big（大去广告）` | `https://cdn.jsdelivr.net/gh/506500125/clash-@main/substore/op2-adblock-big.js` | 不填 |
+   | 4 | `adblock-small（小去广告）` | `https://cdn.jsdelivr.net/gh/506500125/clash-@main/substore/op3-adblock-small.js` | 不填 |
+   | 5 | `phone-slim（手机精简）` | `https://cdn.jsdelivr.net/gh/506500125/clash-@main/substore/op4-phone-slim.js` | 不填 |
 
    顺序不能乱：先识别设备，再生成基础配置，最后按分支加去广告和精简。customName 填错的话，第 1 个操作禁用不了后面的操作（不过每个操作自己还会再识别一次设备兜底，手机不会拿到大去广告，但还是填对最稳）。
 3. 保存。复制这个文件的完整链接备用。

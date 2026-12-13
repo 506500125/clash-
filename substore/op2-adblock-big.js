@@ -1,5 +1,5 @@
 /* ============================================================================
-* op2-adblock-big.js — Sub-Store 脚本操作：大去广告（customName 填 adblock-big）
+* op2-adblock-big.js — Sub-Store 脚本操作：大去广告（customName 填 adblock-big（大去广告））
 * ----------------------------------------------------------------------------
 * 作用：路由器分支专用。把 anti-AD 去广告规则（GitHub
 * privacy-protection-tools/anti-AD，中文区命中率最高，10 万多条域名）

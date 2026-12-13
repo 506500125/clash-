@@ -1,5 +1,5 @@
 /* ============================================================================
-* op0-control.js — Sub-Store 脚本操作：设备识别（customName 填 control）
+* op0-control.js — Sub-Store 脚本操作：设备识别（customName 填 control（设备识别））
 * ----------------------------------------------------------------------------
 * 作用：5 个脚本操作里的第 1 个。判断这次拉取配置的是路由器还是手机，
 * 然后禁用不属于本分支的后续操作：
@@ -42,8 +42,8 @@ function detectDevice(options) {
 // 本分支要禁用的后续操作（按 customName 匹配）
 function disabledFor(branch) {
   return branch === 'phone'
-    ? ['adblock-big']
-    : ['adblock-small', 'phone-slim'];
+    ? ['adblock-big（大去广告）']
+    : ['adblock-small（小去广告）', 'phone-slim（手机精简）'];
 }
 
 // ================= Sub-Store 文件脚本入口 =================

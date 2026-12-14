@@ -34,3 +34,7 @@ payload:
 # SKBJ 主站和视频流（gofile 直链，KoreanBJ/SexKBJ 同用）
 - DOMAIN-SUFFIX,skbj.tv
 - DOMAIN-SUFFIX,gofile.io
+# 机场订阅拉取（Sub-Store 拉订阅走直连，避免掉进漏网之鱼走节点）
+- DOMAIN,api6.nimenshishangdi.cc
+- DOMAIN,sub3.smallstrawberry.com
+- DOMAIN,login.yfjc.xyz
